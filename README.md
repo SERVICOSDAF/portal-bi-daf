@@ -1,2 +1,2 @@
 # portal-bi-dpf
-Portal BI DAF - Diretoria de Planejamento, Gestão e Finanças
+Portal BI DPF - Diretoria de Planejamento, Gestão e Finanças
